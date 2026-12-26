@@ -1,0 +1,9 @@
+{
+  "completed": 0,
+  "agents": {
+    "Nova": {"task":"等待任务","state":"空闲","percent":0,"tokens":0},
+    "Byte": {"task":"等待任务","state":"空闲","percent":0,"tokens":0},
+    "Mochi": {"task":"等待任务","state":"空闲","percent":0,"tokens":0},
+    "Pixel": {"task":"等待任务","state":"空闲","percent":0,"tokens":0}
+  }
+}

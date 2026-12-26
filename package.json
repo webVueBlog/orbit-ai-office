@@ -1,0 +1,1 @@
+{"name":"orbit-office","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build --base=./"},"dependencies":{"playwright":"^1.66.1","three":"^0.188.0","vite":"^8.4.6"}}
